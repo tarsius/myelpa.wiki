@@ -13,7 +13,7 @@ Fork this repository on your preferred forge at
 https://codeberg.org/tarsius/myelpa/ or at https://github.com/tarsius/myelpa/.
 Consider using a name other than "myelpa", you can also change this later.
 
-Add some package recipes and probably remove `recipe/package-build`.
+Add some package recipes and probably remove `recipes/package-build`.
 The recipe format is described at https://github.com/melpa/melpa#recipe-format.
 
 You can build locally using the following commands, but have to install docker
