@@ -16,7 +16,8 @@
   it, because you too might want to consider publishing a legacy ELPA.
 
 - [ZELPA](https://zeniesqis.statichost.page/posts/Code/zelpa/) Zenie's Emacs
-  Lisp Package Archive
+  Lisp Package Archive.
+  ([Announcement](https://zeniesqis.statichost.page/posts/Code/zelpa/))
 
 - HELPA (HumanEmacs ELPA) doesn't exist yet, but once it does, it
   [might](https://codeberg.org/human-emacs/helpa/issues/1) use MyELPA.
