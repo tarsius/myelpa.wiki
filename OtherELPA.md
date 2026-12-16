@@ -1,7 +1,7 @@
 # Using MyELPA
 
 - [MyELPA](https://tarsius.codeberg.page/myelpa/) the example / template.
-  You are here.
+  You are here. ([Announcement](https://emacsair.me/2026/07/03/melpa-channels/))
 
 - [TELPA](https://codeberg.org/tarsius/telpa) **My** MyELPA.
 
@@ -25,10 +25,10 @@
 Hopefully more will appear in the [list of
 forks](https://codeberg.org/tarsius/myelpa/forks).
 
-Feel free to also introduce YourELPA here.  Note that while wiki is published
-[on Codeberg](https://codeberg.org/tarsius) and [on
-Github](https://github.com/tarsius/myelpa/wiki), only the former can be used
-to make edits.
+Feel free to also introduce YourELPA here.  Note that while wiki is
+published [on Codeberg](https://codeberg.org/tarsius/myelpa/wiki) and
+[on Github](https://github.com/tarsius/myelpa/wiki), only the former
+can be used to make edits.
 
 # Using other tooling
 
